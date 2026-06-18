@@ -1,0 +1,79 @@
+body{
+   font-family: "Happy Monkey", system-ui;
+   text-align: center;
+   background: linear-gradient(lightskyblue, pink);
+   color: whitesmoke;
+   text-shadow:  0 0 2px black;
+}
+
+#img{
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  border: 5px solid #ec8cbc;
+}
+
+#header{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#bday_age, #bday_date{
+  background-color: #ec8cbc;
+  padding: 4px 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.gift-section{
+  margin-top: 70px;
+}
+
+.Gift{
+  width: 400px;
+  height: 400px;
+  border: 6px solid white;
+  border-radius: 10px;
+  background-image: url("https://www.billboard.com/wp-content/uploads/2022/12/christmas-holiday-gifts-2022-billboard-1548.jpg?w=1024");
+  background-size: cover;
+  margin: 0 auto;
+}
+
+#gift-img:hover{
+  background-image: url("https://xmobile.lk/wp-content/uploads/2025/09/Apple-iPhone-17-2.jpg");
+}
+
+#gift-gif:hover{
+  background-image: url("https://media.tenor.com/3K4bgfughfsAAAAM/uh-oh-run-away.gif");
+}
+
+#gift-badAss:hover{
+  background-image: url("https://gifdb.com/images/thumbnail/the-rock-eyebrow-raise-through-glasses-walkout-it0d58aebv7iy6q7.gif");
+}
+
+#gift-genius:hover{
+  background-image: url("https://i.pinimg.com/originals/df/21/5b/df215b75ebbf175e374f996517d24b7d.gif");
+}
+
+#gift-f1-gif:hover{
+  background-image: url("https://i.pinimg.com/originals/b9/f5/9b/b9f59bc10fc9ece42c7cbe8388961629.gif");
+}
+#gift-f1-gif{
+  
+  height: 200px;
+  
+}
+
+#footer{
+  color: whitesmoke;
+}
+
+
+
+
+
+
+
+
